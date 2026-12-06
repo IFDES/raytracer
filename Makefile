@@ -21,7 +21,7 @@ debug: CFLAGS := -std=c99 -g -O0 -Wall -Wextra -Wpedantic -fsanitize=address,und
 debug: clean $(TARGET)
 
 test: $(TARGET)
-	./tests/run_tests.sh ./$(TARGET)
+	sh tests/run_tests.sh ./$(TARGET)
 
 clean:
 	rm -f $(TARGET) $(OBJS)

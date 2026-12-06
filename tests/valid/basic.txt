@@ -1,0 +1,12 @@
+# Two spheres on a large "ground" sphere, lit from the upper right.
+320 240          # image width and height
+2.0              # viewport height
+1.0              # focal length
+10.0 10.0 5.0 400.0   # light x y z, brightness
+3
+0x202838 0xE04A3A 0x3AA0E0
+0                # background = first color
+3
+ 1.2  0.0 -5.0 1.0 1
+-1.2  0.0 -5.0 1.0 2
+ 0.0 -101.0 -5.0 100.0 2
